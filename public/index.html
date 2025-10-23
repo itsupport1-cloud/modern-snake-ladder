@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>لعبة السلم والثعبان — جماعية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" stroke="#3b82f6" stroke-width="2"/>
+          <circle cx="9" cy="10" r="1.8" fill="#22c55e"/><circle cx="15" cy="14" r="1.8" fill="#3b82f6"/>
+        </svg>
+        <h1>السلم والثعبان — نسخة فاتحة</h1>
+      </div>
+      <div class="controls">
+        <input id="nameInput" placeholder="اكتب اسمك..." />
+        <button id="joinBtn" class="btn icon">
+          <span class="ico">➕</span><span>انضم</span>
+        </button>
+        <button id="startBtn" class="btn primary icon">
+          <span class="ico">🚀</span><span>ابدأ</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="board-area">
+        <div id="board" class="board"></div>
+      </section>
+
+      <aside class="side">
+        <div class="panel">
+          <div class="row"><span>الحالة:</span> <strong id="status">غير متصل</strong></div>
+          <div class="row"><span>الدور:</span> <strong id="turnInfo">-</strong></div>
+          <div id="playersList" class="players"></div>
+          <div class="diceRow">
+            <div id="diceDisplay" class="dice">-</div>
+            <button id="rollBtn" class="btn">
+              <span class="ico">🎲</span><span>ارمِ النرد</span>
+            </button>
+          </div>
+          <div class="log" id="log"></div>
+          <div class="hint">خانات الكروت: كل ٥ عدا ١٠٠</div>
+        </div>
+      </aside>
+    </main>
+
+    <div id="modal" class="modal hidden"></div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

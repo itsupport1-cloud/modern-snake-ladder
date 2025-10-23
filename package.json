@@ -1,0 +1,17 @@
+{
+  "name": "modern-snake-ladder",
+  "version": "1.0.0",
+  "description": "Arabic multiplayer Snake & Ladder (light theme) + random cards + quiz bank",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "node generate_questions.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
